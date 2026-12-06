@@ -1,4 +1,4 @@
-# Power-BI
+# Sales data analysis
 This is the  Data Transformation & Data Modeling. This Data will help explore e-commerce sales data analysis using Power BI.
 ## Import Data:
 1.Get data,Excel workbook,Browse,data select,load.
