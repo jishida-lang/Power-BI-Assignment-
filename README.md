@@ -1,5 +1,5 @@
-# Power-BI-Assignment-
-This is the first Power BI Assignment 1 – Data Transformation &amp; Data Modeling. This assignment will help you explore e-commerce sales data analysis using Power BI.
+# Power-BI
+This is the  Data Transformation & Data Modeling. This Data will help explore e-commerce sales data analysis using Power BI.
 ## Import Data:
 1.Get data,Excel workbook,Browse,data select,load.
 2.Home, Tranformdata - get Power Query Editor.
